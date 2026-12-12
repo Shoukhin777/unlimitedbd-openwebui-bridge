@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-openwebui-bridge",
+  "title": "UnlimitedBD Open WebUI Bridge",
+  "summary": "Provide a bounded non-streaming Open WebUI chat completion client with explicit model selection and normalized response handling.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py example.json",
+    "inputs": "Model ID, user text and output-token bound; optional authorized Open WebUI origin and API token from environment.",
+    "outputs": "Validated chat request or returned assistant text and usage.",
+    "limitations": "No model or tool provisioning. Operator must choose a model without side-effectful tools; remote model behavior is not sandboxed. Explicit execute only, no persistent chat state, no automatic retries."
+  },
+  "source_files": [
+    "core.py",
+    "tool.py",
+    "example.json"
+  ],
+  "test_files": [
+    "test_core.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "open-webui",
+    "llm",
+    "chat-completions",
+    "local-ai",
+    "api-client",
+    "python",
+    "open-source",
+    "unlimitedbd-labs",
+    "automation"
+  ],
+  "hashtags": [
+    "#OpenWebui",
+    "#Llm",
+    "#ChatCompletions",
+    "#LocalAi",
+    "#ApiClient",
+    "#Python",
+    "#OpenSource",
+    "#UnlimitedbdLabs",
+    "#Automation"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "discovery_text": "Provide a bounded non-streaming Open WebUI chat completion client with explicit model selection and normalized response handling. Inputs: Model ID, user text and output-token bound; optional authorized Open WebUI origin and API token from environment. Outputs: Validated chat request or returned assistant text and usage. Limits: No model or tool provisioning. Operator must choose a model without side-effectful tools; remote model behavior is not sandboxed. Explicit execute only, no persistent chat state, no automatic retries.",
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not execution authorization."
+}

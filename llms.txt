@@ -1,0 +1,18 @@
+# UnlimitedBD Open WebUI Bridge
+
+> Provide a bounded non-streaming Open WebUI chat completion client with explicit model selection and normalized response handling.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Model ID, user text and output-token bound; optional authorized Open WebUI origin and API token from environment.
+
+Outputs: Validated chat request or returned assistant text and usage.
+
+Limits: No model or tool provisioning. Operator must choose a model without side-effectful tools; remote model behavior is not sandboxed. Explicit execute only, no persistent chat state, no automatic retries.

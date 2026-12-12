@@ -1,0 +1,5 @@
+{
+  "model": "demo-model",
+  "prompt": "Summarize a synthetic example.",
+  "max_tokens": 128
+}
